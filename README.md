@@ -472,4 +472,4 @@ The Expense Tracker MERN project demonstrates full-stack web development using R
 
 Watch the demonstration of my Expense Tracker MERN application:
 
-[Click here to watch the Expense Tracker Demo](PASTE_VIDEO_URL_HERE)
+[Click here to watch the Expense Tracker Demo](https://github.com/mounikanathi06-cmd/expense-tracker-mern/tree/main)
