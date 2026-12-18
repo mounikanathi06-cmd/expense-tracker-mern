@@ -360,15 +360,13 @@ Vite will display a local development URL. Open that URL in your browser (usuall
 
 
 
-\### 1. User Registration
-
-
+1\. User Registration
 
 !\[Registration](screenshots/Registration.jpeg)
 
 
 
-\### 2. User Login
+2\. User Login
 
 
 
@@ -376,7 +374,7 @@ Vite will display a local development URL. Open that URL in your browser (usuall
 
 
 
-\### 3. Dashboard
+3\. Dashboard
 
 
 
@@ -384,7 +382,7 @@ Vite will display a local development URL. Open that URL in your browser (usuall
 
 
 
-\### 4. Expense Analysis
+4\. Expense Analysis
 
 
 
@@ -392,7 +390,7 @@ Vite will display a local development URL. Open that URL in your browser (usuall
 
 
 
-\### 5. Transactions
+5\. Transactions
 
 
 
