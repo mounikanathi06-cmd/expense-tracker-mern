@@ -17,18 +17,12 @@ The Expense Tracker is designed to help users maintain their personal finances e
 \## ✨ Features and Functionality
 
 
-
-\- \*\*User Registration:\*\* Create a new account.
-
-\- \*\*User Login:\*\* Securely access the application.
-
-\- \*\*Dashboard:\*\* View financial information in one place.
-
-\- \*\*Income Management:\*\* Track and manage income.
-
-\- \*\*Expense Management:\*\* Add and manage expenses.
-
-\- \*\*Transaction History:\*\* View recorded financial transactions.
+- **User Registration:** Create a new account.
+- **User Login:** Securely access the application.
+- **Dashboard:** View financial information in one place.
+- **Income Management:** Track and manage income.
+- **Expense Management:** Add and manage expenses.
+- **Transaction History:** View recorded financial transactions.
 
 \- \*\*Expense Analysis:\*\* Monitor spending through visual analysis.
 
@@ -360,45 +354,22 @@ Vite will display a local development URL. Open that URL in your browser (usuall
 
 
 
-\### 1. User Registration
+## 📸 Application Screenshots
 
+### 1. User Registration
+![Registration](screenshots/Registration.jpeg)
 
+### 2. User Login
+![Login](screenshots/Login.jpeg)
 
-!\[Registration](screenshots/Registration.jpeg)
+### 3. Dashboard
+![Dashboard](screenshots/Dashboard.jpeg)
 
+### 4. Expense Analysis
+![Expense Analysis](screenshots/Expense%20Analysis.jpeg)
 
-
-\### 2. User Login
-
-
-
-!\[Login](screenshots/Login.jpeg)
-
-
-
-\### 3. Dashboard
-
-
-
-!\[Dashboard](screenshots/Dashboard.jpeg)
-
-
-
-\### 4. Expense Analysis
-
-
-
-!\[Expense Analysis](screenshots/Expense%20Analysis.jpeg)
-
-
-
-\### 5. Transactions
-
-
-
-!\[Transactions](screenshots/Transactions.jpeg)
-
-
+### 5. Transactions
+![Transactions](screenshots/Transactions.jpeg)
 
 \## 🤖 AI Development Experience – Code0
 
