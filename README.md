@@ -468,4 +468,8 @@ The Expense Tracker MERN project demonstrates full-stack web development using R
 
 
 \*\*Developed as a Full-Stack MERN Project with Code0 AI Assistance.\*\*
+## 🎥 Project Demo Video
 
+Watch the demonstration of my Expense Tracker MERN application:
+
+[Click here to watch the Expense Tracker Demo](PASTE_VIDEO_URL_HERE)
