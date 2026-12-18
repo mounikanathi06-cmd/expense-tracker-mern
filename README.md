@@ -358,45 +358,33 @@ Vite will display a local development URL. Open that URL in your browser (usuall
 
 \## 📸 Application Screenshots
 
-
-
-1\. User Registration
+\### 1. User Registration
 
 !\[Registration](screenshots/Registration.jpeg)
 
 
 
-2\. User Login
-
-
+\### 2. User Login
 
 !\[Login](screenshots/Login.jpeg)
 
 
 
-3\. Dashboard
-
-
+\### 3. Dashboard
 
 !\[Dashboard](screenshots/Dashboard.jpeg)
 
 
 
-4\. Expense Analysis
-
-
+\### 4. Expense Analysis
 
 !\[Expense Analysis](screenshots/Expense%20Analysis.jpeg)
 
 
 
-5\. Transactions
-
-
+\### 5. Transactions
 
 !\[Transactions](screenshots/Transactions.jpeg)
-
-
 
 \## 🤖 AI Development Experience – Code0
 
