@@ -358,7 +358,11 @@ Vite will display a local development URL. Open that URL in your browser (usuall
 
 \## 📸 Application Screenshots
 
+
+
 \### 1. User Registration
+
+
 
 !\[Registration](screenshots/Registration.jpeg)
 
@@ -366,11 +370,15 @@ Vite will display a local development URL. Open that URL in your browser (usuall
 
 \### 2. User Login
 
+
+
 !\[Login](screenshots/Login.jpeg)
 
 
 
 \### 3. Dashboard
+
+
 
 !\[Dashboard](screenshots/Dashboard.jpeg)
 
@@ -378,17 +386,21 @@ Vite will display a local development URL. Open that URL in your browser (usuall
 
 \### 4. Expense Analysis
 
+
+
 !\[Expense Analysis](screenshots/Expense%20Analysis.jpeg)
 
 
 
 \### 5. Transactions
 
+
+
 !\[Transactions](screenshots/Transactions.jpeg)
 
+
+
 \## 🤖 AI Development Experience – Code0
-
-
 
 Code0 AI was used as an AI development assistant during the development of this Expense Tracker application.
 
